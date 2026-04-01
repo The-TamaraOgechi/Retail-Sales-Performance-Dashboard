@@ -79,11 +79,10 @@ The dataset contains retail sales transactions including:
 ## Files in this Repository
 
 - `reports/retail_sales_dashboard.pbix`  
-- `data/`  
-- `images/`  
+- `data/sample data.xslx`  
+- `images/overview.png`  
 
 ---
 
 ## Author
-
 Tamara Ogechi
